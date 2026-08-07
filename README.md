@@ -1,5 +1,5 @@
 #  LCD1602 DRIVER for ESP-IDF
-![Description of image](assets/header.png)
+![Description of image](assets/header.PNG)
 
 A lightweight driver for lcd1602 display connected via a PCF8574 I2C backpack
 ## 🚀 FEATURES
@@ -24,7 +24,7 @@ Copy the source and header files from the 'src/' into your project
     |  GPIO 21 <-> SDA  |
     |  GPIO 22 <-> SCL  |
 
-![Description of image](assets/wiring_wowki.png)  
+![Description of image](assets/wiring_wokwi.png)  
 Wiring diagram created using Wokwi
 
 ## 🛠️ EXAMPLE
@@ -64,4 +64,4 @@ void app_main(void)
 }
 ```
 ## 📄 LICENSE 
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation. See the [LICENSE](LICENSE) file for details.
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation. See the [LICENSE](LICENSE.md) file for details.
