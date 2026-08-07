@@ -1,5 +1,5 @@
 #  LCD1602 DRIVER for ESP-IDF
-![Description of image](assets/header.PNG)
+![Description of image](assets/header.png)
 
 A lightweight driver for lcd1602 display connected via a PCF8574 I2C backpack
 ## 🚀 FEATURES
