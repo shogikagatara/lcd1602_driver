@@ -39,7 +39,6 @@ esp_err_t lcd1602_send(lcd1602_t lcd_t, uint8_t data, uint8_t rs)
 
 esp_err_t lcd1602_init(lcd1602_t *lcd_t, i2c_master_dev_handle_t dev_handle)
 {
-    esp_err_t esp_err;
     lcd1602_t lcd_local;
     lcd_local = malloc(sizeof(struct lcd1602_struct));
     if (lcd_local == NULL)
@@ -54,12 +53,6 @@ esp_err_t lcd1602_init(lcd1602_t *lcd_t, i2c_master_dev_handle_t dev_handle)
     vTaskDelay(pdMS_TO_TICKS(1));
     LCD_CHECK(lcd1602_send(lcd_local, 0x30, LCD_CMD));
     vTaskDelay(pdMS_TO_TICKS(1));
-
-    if (esp_err != ESP_OK)
-    {
-        free(lcd_local);
-        return esp_err;
-    }
 
     LCD_CHECK(lcd1602_send(lcd_local, 0x20, LCD_CMD));
     vTaskDelay(pdMS_TO_TICKS(10));
